@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>A Gift of Gratitude | For Sir James & Dr. Arnel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --primary-dark: #0f172a;
+            --accent-blue: #3b82f6;
+            --accent-gold: #f59e0b;
+            --soft-bg: #f8fafc;
+            --card-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        * { 
+            box-sizing: border-box; 
+            margin: 0; 
+            padding: 0; 
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--soft-bg);
+            background-image: radial-gradient(#cbd5e1 0.5px, transparent 0.5px);
+            background-size: 20px 20px; /* Subtle pattern for a professional look */
+            color: #1e293b;
+            line-height: 1.8;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, #1e293b 100%);
+            color: white;
+            padding: clamp(3rem, 10vw, 5rem) 1.5rem;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0% 100%);
+        }
+
+        header h1 { 
+            font-size: clamp(1.8rem, 5vw, 2.8rem); 
+            letter-spacing: -0.5px;
+        }
+
+        header p { 
+            color: #94a3b8; 
+            margin-top: 10px; 
+            font-size: clamp(1rem, 2vw, 1.2rem);
+        }
+
+        main {
+            width: 95%;
+            max-width: 1000px;
+            margin: -4rem auto 4rem;
+            padding: 0 10px;
+        }
+
+        /* The Gratitude Letter Styling */
+        .mentor-message {
+            background: white;
+            border-radius: 24px;
+            padding: clamp(1.5rem, 5vw, 3rem);
+            box-shadow: var(--card-shadow);
+            border: 1px solid #e2e8f0;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .mentor-message h2 {
+            color: var(--primary-dark);
+            margin-bottom: 1.5rem;
+            font-size: clamp(1.3rem, 3vw, 1.8rem);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .thank-you-note {
+            font-size: clamp(1rem, 2vw, 1.15rem);
+            color: #334155;
+        }
+
+        .highlight-name {
+            color: var(--accent-blue);
+            font-weight: 800;
+            text-decoration: underline rgba(59, 130, 246, 0.2) 4px;
+        }
+
+        .quote-box {
+            background: #fffbeb;
+            border-left: 5px solid var(--accent-gold);
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-radius: 0 12px 12px 0;
+            font-style: italic;
+            color: #92400e;
+            font-weight: 500;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        /* Auto-Adjusting Grid */
+        .grid {
+            display: grid;
+            /* This makes it auto-adjust: 1 column on mobile, 2/3 on desktop */
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 2rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--card-shadow);
+            display: flex;
+            flex-direction: column;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card:hover { 
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+        }
+
+        .card-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-body { 
+            padding: 1.8rem; 
+            flex-grow: 1; 
+            display: flex; 
+            flex-direction: column; 
+        }
+        
+        .card-body h3 { margin-bottom: 12px; color: var(--primary-dark); }
+        .card-body p { font-size: 0.95rem; color: #64748b; margin-bottom: 2rem; flex-grow: 1; }
+
+        .btn {
+            display: block;
+            text-align: center;
+            background: var(--accent-blue);
+            color: white;
+            text-decoration: none;
+            padding: 14px;
+            border-radius: 12px;
+            font-weight: 700;
+            transition: all 0.2s;
+            box-shadow: 0 4px 6px -1px rgba(59, 130, 246, 0.3);
+        }
+
+        .btn:hover { background: #1d4ed8; filter: brightness(1.1); }
+
+        .btn-gold {
+            background: var(--accent-gold);
+            box-shadow: 0 4px 6px -1px rgba(245, 158, 11, 0.3);
+        }
+
+        /* Highlight the Drive card on larger screens */
+        @media (min-width: 1000px) {
+            .full-width-card { grid-column: span 2; }
+        }
+
+        footer {
+            text-align: center;
+            padding: 4rem 1.5rem;
+            color: #475569;
+            font-size: 1rem;
+            font-weight: 500;
+        }
+
+        .heart { color: #e11d48; display: inline-block; animation: pulse 1.5s infinite; }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Project Starter Kit</h1>
+    <p>A humble gift for my idols</p>
+</header>
+
+<main>
+    <section class="mentor-message">
+        <h2>A Personal Message to my idols</h2>
+        <div class="thank-you-note">
+            <p>
+                To <span class="highlight-name">Sir James</span> and <span class="highlight-name">Doctor Arnel</span>,
+            </p>
+            <p>
+                Thank you <strong>Sir James</strong> for helping me get enrolled. Even though I struggle with the idea of being physically present due to my mental capacity and the fact that I don't naturally excel in a traditional academic setup, your help made this possible.
+            </p>
+            <p>
+                I am not the best at all the subjects I’m in right now, but I carry the words of <strong>Doctor Arnel</strong> with me:
+            </p>
+            <div class="quote-box">
+                "No matter how hard it is, don't give up."
+            </div>
+            <p>
+                I really hope I can get involved in projects soon. And hopefully, I’ll get that invite when PE class starts—mostly so I can escape the PE drills (just kidding, Sirs!).
+            </p>
+            <p>
+                Since I don’t have the funds to pay you back properly yet, please accept this <strong>Complete Starter Kit for Pest Detection</strong> and other models as my way of showing my deep appreciation. Thank you for believing in me.
+            </p>
+        </div>
+    </section>
+
+    <h2 style="margin: 0 0 20px 10px; font-size: 1.5rem;">🛠️ Tools & Project Files</h2>
+    
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=500&q=80" alt="Simulation" class="card-img">
+            <div class="card-body">
+                <h3>Wokwi Simulator</h3>
+                <p>Perfect for testing ESP32 and Arduino code before building the physical pest detection hardware.</p>
+                <a href="https://wokwi.com/" target="_blank" class="btn">Launch Simulator</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?auto=format&fit=crop&w=500&q=80" alt="Circuit Design" class="card-img">
+            <div class="card-body">
+                <h3>EasyEDA Designer</h3>
+                <p>Use this for the schematic designs and PCB layouts of the detection models.</p>
+                <a href="https://easyeda.com/" target="_blank" class="btn">Design Circuits</a>
+            </div>
+        </div>
+
+        <div class="card full-width-card">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80" alt="Data" class="card-img">
+            <div class="card-body">
+                <h3>The Starter Kit (Drive)</h3>
+                <p>This is the main payment: Includes Pest Detection datasets, trained models, and documentation for Sir James and Dr. Arnel.</p>
+                <a href="https://drive.google.com/drive/folders/10G1H0FH-vd2pNL0MF37ot6lYHGgXx-et" target="_blank" class="btn btn-gold">Download Complete Kit</a>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    Developed with sincere gratitude for Sir James & Doctor Arnel <span class="heart">❤</span> 2026
+</footer>
+
+</body>
+</html>
